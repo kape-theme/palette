@@ -1,22 +1,133 @@
 {
   "name": "Kape",
-  "description": "A dark color scheme rooted in coffee, earth, and amber.",
-  "version": "1.0.0",
+  "description": "A warm dark and light colorscheme rooted in coffee, earth, and amber on a near-OLED void canvas.",
+  "version": "2.0.0",
   "author": "gabiuz",
   "license": "MIT",
 
+  "themes": {
+    "kape": {
+      "dark": {
+        "bg": "#060505",
+        "panel": "#100f0e",
+        "raised": "#1e1c1a",
+        "sunken": "#030303",
+        "fg": "#d4be98",
+        "fgMuted": "#bdae8b",
+        "fgSubtle": "#928374",
+        "accent": "#e7bb5c",
+        "accentHover": "#f0cc7a",
+        "accentFg": "#060505",
+        "accentSoft": "rgb(231 187 92 / 0.150)",
+        "success": "#b4c76e",
+        "successBg": "#2a3120",
+        "warning": "#e7bb5c",
+        "warningBg": "#3a2e1a",
+        "danger": "#e27871",
+        "dangerBg": "#3c1f1e",
+        "border": "transparent",
+        "borderStrong": "rgb(212 190 152 / 0.080)",
+        "focusColor": "#e7bb5c",
+        "hoverTint": "rgb(212 190 152 / 0.060)",
+        "activeTint": "rgb(212 190 152 / 0.100)",
+        "scrim": "rgb(3 3 3 / 0.780)",
+        "chromeBg": "rgb(6 5 5 / 0.880)"
+      },
+      "light": {
+        "bg": "#f6f0e6",
+        "panel": "#efe7da",
+        "raised": "#e6dccb",
+        "sunken": "#e9dfd1",
+        "fg": "#241c16",
+        "fgMuted": "#53463a",
+        "fgSubtle": "#635445",
+        "accent": "#8c5210",
+        "accentHover": "#73420b",
+        "accentFg": "#fbf7ef",
+        "accentSoft": "rgb(140 82 16 / 0.130)",
+        "success": "#3a5a18",
+        "successBg": "rgb(58 90 24 / 0.110)",
+        "warning": "#804c0d",
+        "warningBg": "rgb(128 76 13 / 0.120)",
+        "danger": "#982723",
+        "dangerBg": "rgb(152 39 35 / 0.110)",
+        "border": "transparent",
+        "borderStrong": "rgb(36 28 22 / 0.090)",
+        "focusColor": "#8c5210",
+        "hoverTint": "rgb(36 28 22 / 0.045)",
+        "activeTint": "rgb(36 28 22 / 0.080)",
+        "scrim": "rgb(20 16 12 / 0.360)",
+        "chromeBg": "rgb(246 240 230 / 0.880)"
+      }
+    },
+    "neutral": {
+      "dark": {
+        "bg": "#121110",
+        "panel": "#1a1917",
+        "raised": "#24221f",
+        "sunken": "#0d0c0b",
+        "fg": "#eceae6",
+        "fgMuted": "#b8b2a8",
+        "fgSubtle": "#8f8a80",
+        "accent": "#eceae6",
+        "accentHover": "#faf8f5",
+        "accentFg": "#121110",
+        "accentSoft": "rgb(236 234 230 / 0.100)",
+        "success": "#9ec282",
+        "successBg": "rgb(158 194 130 / 0.140)",
+        "warning": "#e0b666",
+        "warningBg": "rgb(224 182 102 / 0.140)",
+        "danger": "#e0756b",
+        "dangerBg": "rgb(224 117 107 / 0.150)",
+        "border": "transparent",
+        "borderStrong": "rgb(236 234 230 / 0.080)",
+        "focusColor": "#eceae6",
+        "hoverTint": "rgb(236 234 230 / 0.060)",
+        "activeTint": "rgb(236 234 230 / 0.100)",
+        "scrim": "rgb(6 5 5 / 0.720)",
+        "chromeBg": "rgb(18 17 16 / 0.880)"
+      },
+      "light": {
+        "bg": "#f8f7f4",
+        "panel": "#f1efe9",
+        "raised": "#e7e4dc",
+        "sunken": "#eae7e0",
+        "fg": "#191816",
+        "fgMuted": "#57534c",
+        "fgSubtle": "#6b665e",
+        "accent": "#191816",
+        "accentHover": "#33312d",
+        "accentFg": "#f8f7f4",
+        "accentSoft": "rgb(25 24 22 / 0.070)",
+        "success": "#255c32",
+        "successBg": "rgb(37 92 50 / 0.100)",
+        "warning": "#82510b",
+        "warningBg": "rgb(130 81 11 / 0.110)",
+        "danger": "#a42823",
+        "dangerBg": "rgb(164 40 35 / 0.100)",
+        "border": "transparent",
+        "borderStrong": "rgb(25 24 22 / 0.090)",
+        "focusColor": "#191816",
+        "hoverTint": "rgb(25 24 22 / 0.045)",
+        "activeTint": "rgb(25 24 22 / 0.080)",
+        "scrim": "rgb(20 16 12 / 0.360)",
+        "chromeBg": "rgb(248 247 244 / 0.880)"
+      }
+    }
+  },
+
   "base": {
     "background": {
-      "hex": "#181616",
-      "rgb": { "r": 24, "g": 22, "b": 22 },
-      "hsl": { "h": 0, "s": 4, "l": 9 },
-      "description": "Main background"
+      "hex": "#060505",
+      "rgb": { "r": 6, "g": 5, "b": 5 },
+      "hsl": { "h": 0, "s": 9, "l": 2 },
+      "description": "Main near-OLED canvas background"
     },
     "surface": {
-      "hex": "#1e1b1b",
-      "rgb": { "r": 30, "g": 27, "b": 27 },
-      "hsl": { "h": 0, "s": 5, "l": 11 },
-      "description": "Raised surface background for sidebars, tabs, and inlay hints"
+      "hex": "#100f0e",
+      "rgb": { "r": 16, "g": 15, "b": 14 },
+      "hsl": { "h": 30, "s": 7, "l": 6 },
+      "description": "Tonal surface background for sidebars, tabs, and resting panels"
     },
     "foreground": {
       "hex": "#d4be98",
@@ -28,13 +139,13 @@
       "hex": "#bdae8b",
       "rgb": { "r": 189, "g": 174, "b": 139 },
       "hsl": { "h": 39, "s": 28, "l": 64 },
-      "description": "Secondary / subdued text"
+      "description": "Secondary text and comments"
     },
     "third_text": {
       "hex": "#928374",
       "rgb": { "r": 146, "g": 131, "b": 116 },
       "hsl": { "h": 28, "s": 11, "l": 51 },
-      "description": "Muted text, hints, metadata"
+      "description": "Muted text, hints, and metadata"
     }
   },
 
@@ -92,7 +203,7 @@
   "ansi": {
     "description": "16-color ANSI terminal mapping",
     "normal": {
-      "black":   { "hex": "#181616", "rgb": { "r": 24,  "g": 22,  "b": 22  }, "hsl": { "h": 0,   "s": 4,  "l": 9  } },
+      "black":   { "hex": "#060505", "rgb": { "r": 6,   "g": 5,   "b": 5   }, "hsl": { "h": 0,   "s": 9,  "l": 2  } },
       "red":     { "hex": "#b53535", "rgb": { "r": 181, "g": 53,  "b": 53  }, "hsl": { "h": 0,   "s": 55, "l": 46 } },
       "green":   { "hex": "#b4c76e", "rgb": { "r": 180, "g": 199, "b": 110 }, "hsl": { "h": 74,  "s": 40, "l": 61 } },
       "yellow":  { "hex": "#e7bb5c", "rgb": { "r": 231, "g": 187, "b": 92  }, "hsl": { "h": 39,  "s": 75, "l": 63 } },
@@ -102,7 +213,7 @@
       "white":   { "hex": "#c2c2c2", "rgb": { "r": 194, "g": 194, "b": 194 }, "hsl": { "h": 0,   "s": 0,  "l": 76 } }
     },
     "bright": {
-      "black":   { "hex": "#2e2a2a", "rgb": { "r": 46,  "g": 42,  "b": 42  }, "hsl": { "h": 0,   "s": 5,  "l": 17 } },
+      "black":   { "hex": "#1e1c1a", "rgb": { "r": 30,  "g": 28,  "b": 26  }, "hsl": { "h": 30,  "s": 7,  "l": 11 } },
       "red":     { "hex": "#c94040", "rgb": { "r": 201, "g": 64,  "b": 64  }, "hsl": { "h": 0,   "s": 55, "l": 52 } },
       "green":   { "hex": "#cad98a", "rgb": { "r": 202, "g": 217, "b": 138 }, "hsl": { "h": 74,  "s": 44, "l": 70 } },
       "yellow":  { "hex": "#f0cc7a", "rgb": { "r": 240, "g": 204, "b": 122 }, "hsl": { "h": 39,  "s": 82, "l": 71 } },
@@ -122,10 +233,10 @@
   "ui": {
     "description": "Editor UI support colors used by richer ports such as Neovim",
     "selection_background": {
-      "hex": "#2e2a2a",
-      "rgb": { "r": 46, "g": 42, "b": 42 },
-      "hsl": { "h": 0, "s": 5, "l": 17 },
-      "description": "Selection and word-highlight background"
+      "hex": "#1e1c1a",
+      "rgb": { "r": 30, "g": 28, "b": 26 },
+      "hsl": { "h": 30, "s": 7, "l": 11 },
+      "description": "Selection, active tab, and word-highlight background"
     },
     "visual": {
       "red": {

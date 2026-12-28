@@ -36,7 +36,7 @@ console.log(ui.visual.red.hex);    // "#3c1f1e"
 import { hex } from "@kape-theme/palette";
 
 hex("accents.yellow");      // "#e7bb5c"
-hex("base.background");     // "#181616"
+hex("base.background");     // "#060505"
 hex("ansi.bright.magenta"); // "#c8889a"
 ```
 
@@ -76,8 +76,8 @@ const colors = require("@kape-theme/palette/colors.json");
 
 | Role | Hex |
 |---|---|
-| `base.background` | `#181616` |
-| `base.surface` | `#1e1b1b` |
+| `base.background` | `#060505` |
+| `base.surface` | `#100f0e` |
 | `base.foreground` | `#d4be98` |
 | `base.second_text` | `#bdae8b` |
 | `base.third_text` | `#928374` |

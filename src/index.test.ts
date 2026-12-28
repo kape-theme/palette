@@ -5,7 +5,7 @@ import palette, { base, accents, ansi, ui, hex, color } from "../src/index.js";
 
 describe("base", () => {
   it("has a background hex color", () => {
-    expect(base.background.hex).toBe("#181616");
+    expect(base.background.hex).toBe("#060505");
   });
 
   it("has rgb values for foreground", () => {
@@ -55,7 +55,7 @@ describe("ansi", () => {
 
 describe("ui", () => {
   it("has selection_background", () => {
-    expect(ui.selection_background.hex).toBe("#2e2a2a");
+    expect(ui.selection_background.hex).toBe("#1e1c1a");
   });
 
   it("has visual.red tint", () => {
@@ -75,7 +75,7 @@ describe("hex()", () => {
   });
 
   it("resolves a base path", () => {
-    expect(hex("base.background")).toBe("#181616");
+    expect(hex("base.background")).toBe("#060505");
   });
 
   it("resolves a deep ansi path", () => {
